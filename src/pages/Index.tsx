@@ -153,9 +153,10 @@ const Index = () => {
                 real-world problems through code.
               </p>
               <p>
-                My journey in software development has been marked by continuous learning and 
-                growth. I've had the privilege of receiving two job offers, a testament to my 
-                commitment to excellence and my ability to deliver high-quality solutions.
+                My path of growth began with kode10x, where I honed my skills and discovered 
+                my passion for creating impactful digital solutions. This journey has been 
+                marked by continuous learning and growth, leading me to receive two job offers—a 
+                testament to my commitment to excellence and ability to deliver high-quality solutions.
               </p>
               <p>
                 With a 5-star client satisfaction rating, I pride myself on not just writing 
