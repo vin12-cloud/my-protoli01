@@ -64,13 +64,20 @@ const Index = () => {
                 Specialized in full-stack development with a keen eye for user experience.
               </p>
               <div className="flex gap-4 pt-4">
-                <Button className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow">
+                <Button 
+                  className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow"
+                  onClick={() => window.location.href = 'mailto:vincentominyi26@gmail.com'}
+                >
                   <Mail className="w-4 h-4 mr-2" />
                   Contact Me
                 </Button>
-                <Button variant="outline" className="border-border hover:bg-secondary">
+                <Button 
+                  variant="outline" 
+                  className="border-border hover:bg-secondary"
+                  onClick={() => window.location.href = 'tel:0916832645'}
+                >
                   <Code2 className="w-4 h-4 mr-2" />
-                  View Projects
+                  Call Me
                 </Button>
               </div>
               <div className="flex gap-4 pt-2">
@@ -82,6 +89,10 @@ const Index = () => {
                    className="text-muted-foreground hover:text-primary transition-colors">
                   <Linkedin className="w-6 h-6" />
                 </a>
+              </div>
+              <div className="text-sm text-muted-foreground pt-2">
+                <p>📧 vincentominyi26@gmail.com</p>
+                <p>📱 0916832645</p>
               </div>
             </div>
             <div className="relative animate-scale-in">
@@ -177,10 +188,27 @@ const Index = () => {
           <p className="text-muted-foreground text-lg mb-8">
             I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
           </p>
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow">
-            <Mail className="w-5 h-5 mr-2" />
-            Get In Touch
-          </Button>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-6">
+            <Button 
+              size="lg" 
+              className="bg-primary hover:bg-primary/90 text-primary-foreground shadow-glow"
+              onClick={() => window.location.href = 'mailto:vincentominyi26@gmail.com'}
+            >
+              <Mail className="w-5 h-5 mr-2" />
+              Email Me
+            </Button>
+            <Button 
+              size="lg" 
+              variant="outline"
+              className="border-border hover:bg-secondary"
+              onClick={() => window.location.href = 'tel:0916832645'}
+            >
+              Call: 0916832645
+            </Button>
+          </div>
+          <p className="text-muted-foreground">
+            Or reach me at: vincentominyi26@gmail.com
+          </p>
         </div>
       </section>
 
